@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>J&amp;H Relaxation &amp; Wellness | Facial Relaxation &amp; Wellness in Marlboro, NJ</title>
-  <meta name="description" content="J&amp;H Relaxation &amp; Wellness is a relaxation and wellness studio in Marlboro, NJ, offering gentle facial relaxation and self-care experiences. Book a visit." />
+  <title>J&amp;H Relaxation &amp; Wellness | Hands-On Facial Sculpting &amp; Wellness in Marlboro, NJ</title>
+  <meta name="description" content="J&amp;H Relaxation &amp; Wellness offers 100% hands-on facial sculpting and Quan Tong Master Meridian Therapy in a private, by-appointment-only studio in Marlboro, NJ." />
   <meta name="theme-color" content="#f7efe1" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="J&amp;H Relaxation &amp; Wellness | Marlboro, NJ" />
-  <meta property="og:description" content="A welcoming space for facial relaxation, wellness and self-care in Marlboro, New Jersey." />
+  <meta property="og:description" content="Private, by-appointment-only hands-on facial sculpting and whole-body meridian wellness in Marlboro, New Jersey." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "HealthAndBeautyBusiness",
     "name": "J&H Relaxation & Wellness",
-    "description": "Relaxation and wellness studio offering gentle facial relaxation and self-care experiences.",
+    "description": "Private, by-appointment-only studio offering 100% hands-on facial sculpting and Quan Tong Master Meridian Therapy.",
     "telephone": "+1-848-388-7519",
     "email": "jhrelaxation@gmail.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "9 South Main Street, St F1",
+      "streetAddress": "9 South Main St, Suite F1",
       "addressLocality": "Marlboro",
       "addressRegion": "NJ",
       "postalCode": "07746",
@@ -1022,6 +1022,48 @@
         transition-duration: 0.01ms !important;
       }
     }
+
+    /* Updated menu: reuse the original service cards, typography and color palette. */
+    .service-menu-item {
+      padding: 18px 0;
+      border-top: 1px solid rgba(58, 33, 15, 0.12);
+    }
+
+    .service-menu-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .service-menu-item h4 {
+      font-size: 1.17rem;
+      line-height: 1.3;
+      margin-bottom: 6px;
+    }
+
+    .service-menu-item .meta {
+      margin-bottom: 8px;
+    }
+
+    .service-menu-item p {
+      margin-bottom: 0;
+    }
+
+    .service-menu-item .menu-price {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--brown);
+    }
+
+    .studio-policy p + p {
+      margin-top: 10px;
+    }
+
+    @media (min-width: 981px) {
+      .wellness-gallery-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        width: calc((100% - 28px) / 2);
+        justify-self: center;
+      }
+    }
   </style>
 </head>
 
@@ -1074,20 +1116,21 @@
         <div class="about-card">
           <div class="section-heading" style="text-align:left;margin:0 0 24px;">
             <div class="small">About Us</div>
-            <h2>Your calming space for facial relaxation &amp; wellness.</h2>
+            <h2>Welcome to J&amp;H Relaxation &amp; Wellness</h2>
+            <p><strong>100% Hands-On Facial Sculpting &amp; Quan Tong Master Meridian Therapy</strong></p>
           </div>
 
           <p>
-            J&amp;H Relaxation &amp; Wellness is a relaxation and wellness studio in Marlboro,
-            New Jersey. Every visit is designed to feel calm, clean, private, and restorative.
+            Located in the heart of Marlboro, NJ, J&amp;H Relaxation &amp; Wellness is an exclusive, strictly by-appointment-only sanctuary dedicated to advanced anti-aging, natural face lifting, and whole-body meridian rejuvenation. We uniquely combine 100% hands-on facial sculpting with our featured Quan Tong Master Meridian Therapy system for true inside-out revitalization.
           </p>
           <p>
-            Our studio focuses on gentle facial relaxation and a peaceful self-care experience.
-            We also introduce guests to our featured whole-body wellness system and options.
+            Unlike crowded, rushed day spas, we operate on a 100% private, one-on-one basis. When you book with us, the entire studio is reserved solely for you—ensuring complete privacy, unhurried care, and zero sales pressure.
           </p>
           <p>
-            Whether you are exploring facial relaxation or simply looking for time to unwind,
-            our approach is centered on comfort, personal attention, and feeling refreshed.
+            Every session begins with a personalized assessment: our facial treatments use purely manual sculpting techniques—no surgery, needles, or devices—to lift contours and smooth fine lines, while our Quan Tong Master therapy deeply penetrates meridians to relieve muscle tension and restore energy balance.
+          </p>
+          <p>
+            Step away from the noise, reclaim your youthful glow, and experience care tailored exclusively to you.
           </p>
         </div>
 
@@ -1176,8 +1219,7 @@
         <div class="small">More Than Facial Care</div>
         <h2>Explore Whole-Body Wellness</h2>
         <p>
-          Wellness is part of our name and our approach to self-care. Learn about our featured
-          whole-body wellness system and its modes in the posters below. Contact us for current availability.
+          Explore our featured whole-body wellness system and its modes in the posters below.
         </p>
       </div>
 
@@ -1190,116 +1232,163 @@
           <img src="32.jpg" alt="Whole-body wellness system and six modes">
         </div>
 
+        <div class="wellness-gallery-card">
+          <img src="https://img.dingliuads.com/file/1796629702031_lQDPJwr1o5yLBCnNBIDNA6Cwxre0v8aRGzcK5VvdJL1lAA_928_1152.jpg" alt="Wholebody Wellness Experience new client trial promotional poster" width="928" height="1152" loading="lazy" decoding="async">
+        </div>
+
+        <div class="wellness-gallery-card">
+          <img src="https://img.dingliuads.com/file/1796629702416_lQDPJw-BysSR96nNBLDNA3-w7XGjFFcaemIK5Vvj2pIRAA_895_1200.jpg" alt="Wholebody Wellness Master soothing herbal warmth and relaxation" width="895" height="1200" loading="lazy" decoding="async">
+        </div>
+
+        <div class="wellness-gallery-card">
+          <img src="https://img.dingliuads.com/file/1796629726884_lQDPJwgeCyV6ZanNBLDNA4CwZu4Tg5rEgyQK5V1vUbDiAA_896_1200.jpg" alt="Whole-Body Wellness System six modes and booking information" width="896" height="1200" loading="lazy" decoding="async">
+        </div>
       </div>
     </section>
 
     <section class="services" id="services">
       <div class="section-heading">
-        <div class="small">Services & Pricing</div>
-        <h2>Facial Relaxation &amp; Wellness Packages</h2>
-        <p>
-          Explore our natural facial relaxation packages and choose an option that suits your self-care routine.
-        </p>
+        <div class="small">Services &amp; Pricing</div>
+        <h2>J&amp;H AGE-LOCKING &amp; WELLNESS STUDIO</h2>
+        <p><strong>100% Hands-On Facial Sculpting &amp; Whole-Body Wellness System</strong></p>
+        <p>Private 1-on-1 Sanctuary &middot; Strictly By Appointment Only</p>
+      </div>
+
+      <div class="section-heading">
+        <h3>✨ NEW CLIENT TRIAL SPECIALS (Limited Time)</h3>
+        <p>First-time clients only. Every first visit includes a complimentary skin aging or wellness assessment.</p>
       </div>
 
       <div class="service-grid">
         <article class="service-card">
-          <div class="service-carousel poster-full">
-            <img class="active" src="exp.jpg" alt="Project experience offer poster">
+          <div class="service-carousel" data-carousel>
+            <img class="active" src="https://i.pinimg.com/1200x/84/cd/b7/84cdb7509c5bacdc80bdf1336985d900.jpg" alt="Hands-on facial care" loading="lazy" decoding="async">
+            <img src="https://images.squarespace-cdn.com/content/v1/5d5f2058a79cbf000111652a/1586842536251-IY8XEBZ4JINBCSKZKAHT/FaceMassage.jpg" alt="Manual facial massage" loading="lazy" decoding="async">
+            <img src="https://i.pinimg.com/1200x/df/fe/bd/dffebdc4792665f4680cdfb0480fd95c.jpg" alt="Natural facial relaxation" loading="lazy" decoding="async">
+            <img src="https://i.pinimg.com/736x/a7/5e/f0/a75ef039455f894cd59d004e84b09e5a.jpg" alt="Facial sculpting treatment" loading="lazy" decoding="async">
           </div>
 
           <div class="service-content">
-            <h3>Project Experience</h3>
-            <div class="meta">Special experience offer</div>
-            <p>
-              Enjoy a natural face lifting relaxation experience at a special introductory price.
-            </p>
-            <div class="price">Project Experience Price · $198</div>
+            <h3>💎 100% HANDS-ON FACIAL REJUVENATION &amp; AGE-LOCKING</h3>
+            <p>Device-Free · Non-Invasive · No Injections · No Botox · No Thread Lifting</p>
+            <div class="service-menu-item">
+              <h4>Express Age-Locking Sculpting</h4>
+              <div class="meta">30 min &middot; <span class="menu-price">$89</span></div>
+              <p>Quick manual lifting, de-puffing, and instant radiance boost—ideal for a midday refresh.</p>
+            </div>
+            <div class="service-menu-item">
+              <h4>Natural Face Lifting &amp; Sculpting</h4>
+              <div class="meta">60 min &middot; <span class="menu-price">$169</span></div>
+              <p>Deep fascia and collagen activation to naturally sculpt jawline and lift cheeks.</p>
+            </div>
+            <div class="service-menu-item">
+              <h4>Signature Anti-Aging Treatment</h4>
+              <div class="meta">90 min &middot; <span class="menu-price">$249</span></div>
+              <p>Comprehensive hands-on anti-aging care targeting fine lines, firmness, and skin vitality.</p>
+            </div>
+            <div class="service-menu-item">
+              <h4>Luxury Face &amp; Neck Rejuvenation</h4>
+              <div class="meta">120 min &middot; <span class="menu-price">$329</span></div>
+              <p>Ultimate dual-zone lifting and deep rejuvenation for both face and neck.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-carousel poster-full" data-carousel>
+            <img class="active" src="31.jpg" alt="Whole-body wellness system overview" loading="lazy" decoding="async">
+            <img src="32.jpg" alt="Whole-body wellness system and six modes" loading="lazy" decoding="async">
+          </div>
+
+          <div class="service-content">
+            <h3>⚡ WHOLE-BODY WELLNESS SYSTEM &amp; THERAPEUTIC RECOVERY</h3>
+            <p>Powered by our advanced Whole-Body Wellness System &amp; targeted meridian techniques</p>
+            <div class="service-menu-item">
+              <h4>Neck &amp; Shoulder Tension Relief</h4>
+              <div class="meta">30 min &middot; <span class="menu-price">$75</span></div>
+              <p>Focused relief for stiff neck and upper-shoulder tightness.</p>
+            </div>
+            <div class="service-menu-item">
+              <h4>Warm Tone Wellness &amp; Meridian Therapy</h4>
+              <div class="meta">45 min &middot; <span class="menu-price">$129</span></div>
+              <p>Deeply penetrates stubborn knots, relieves pain, and restores healthy energy flow.</p>
+            </div>
+            <div class="service-menu-item">
+              <h4>Deep Tissue Therapeutic Care</h4>
+              <div class="meta">60 min &middot; <span class="menu-price">$139</span></div>
+              <p>Full-back and upper-body deep relaxation to melt away chronic stress.</p>
+            </div>
+            <div class="service-menu-item">
+              <h4>Full Body Muscle &amp; Energy Recovery</h4>
+              <div class="meta">90 min &middot; <span class="menu-price">$189</span></div>
+              <p>Head-to-toe meridian and muscle revitalization for complete body balance.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-carousel poster-full" data-carousel>
+            <img class="active" src="https://images.squarespace-cdn.com/content/v1/5d5f2058a79cbf000111652a/1586842536251-IY8XEBZ4JINBCSKZKAHT/FaceMassage.jpg" alt="Manual facial massage" loading="lazy" decoding="async">
+            <img src="https://i.pinimg.com/1200x/84/cd/b7/84cdb7509c5bacdc80bdf1336985d900.jpg" alt="Hands-on facial care" loading="lazy" decoding="async">
+            <img src="31.jpg" alt="Whole-body wellness system overview" loading="lazy" decoding="async">
+          </div>
+
+          <div class="service-content">
+            <h3>🌿 SIGNATURE COMBINATION RITUALS</h3>
+            <p>HANDS-ON FACIAL + BODY WELLNESS</p>
+            <div class="service-menu-item">
+              <h4>Face &amp; Neck Renewal</h4>
+              <div class="meta">60 min &middot; <span class="menu-price">$159</span></div>
+              <p>Targeted firming and brightening care for early signs of aging.</p>
+            </div>
+            <div class="service-menu-item">
+              <h4>Body &amp; Face Rejuvenation</h4>
+              <div class="meta">90 min &middot; <span class="menu-price">$219</span></div>
+              <p>Whole-body meridian relaxation paired with hands-on facial lifting for an inside-out glow.</p>
+            </div>
+            <div class="service-menu-item">
+              <h4>Ultimate Age-Locking Experience</h4>
+              <div class="meta">120 min &middot; <span class="menu-price">$279</span></div>
+              <p>Our signature head-to-toe wellness device therapy combined with advanced facial sculpting.</p>
+            </div>
           </div>
         </article>
 
         <article class="service-card">
           <div class="service-carousel" data-carousel>
-            <img class="active" src="https://i.pinimg.com/1200x/84/cd/b7/84cdb7509c5bacdc80bdf1336985d900.jpg" alt="Single session facial sculpting treatment">
-            <img src="https://images.squarespace-cdn.com/content/v1/5d5f2058a79cbf000111652a/1586842536251-IY8XEBZ4JINBCSKZKAHT/FaceMassage.jpg" alt="Hands-on facial lifting technique">
-            <img src="https://i.pinimg.com/1200x/df/fe/bd/dffebdc4792665f4680cdfb0480fd95c.jpg" alt="Natural facial sculpting session">
-            <img src="https://i.pinimg.com/736x/a7/5e/f0/a75ef039455f894cd59d004e84b09e5a.jpg" alt="Refreshing facial treatment">
+            <img class="active" src="https://i.pinimg.com/1200x/8b/49/32/8b493298510aa82cd86027f2a702918d.jpg" alt="Premium facial relaxation" loading="lazy" decoding="async">
+            <img src="https://i.pinimg.com/736x/d8/90/16/d89016192e58e45db9df89f20f748679.jpg" alt="Facial lifting relaxation" loading="lazy" decoding="async">
+            <img src="https://i.pinimg.com/1200x/e2/83/5d/e2835d86533ef7754575fb9e329beb11.jpg" alt="Luxury facial care" loading="lazy" decoding="async">
+            <img src="https://i.pinimg.com/736x/d1/cf/e1/d1cfe1823699e9cfa29879493520aae9.jpg" alt="Relaxing face treatment" loading="lazy" decoding="async">
           </div>
 
           <div class="service-content">
-            <h3>Single Session Evaluation &amp; Treatment</h3>
-            <div class="meta">Personalized evaluation + hands-on treatment</div>
-            <p>
-              Experience the magic of our 100% natural, hands-on facial sculpting and lifting
-              technique. Perfect for an instant, refreshed glow before a special event.
-            </p>
-            <div class="price">$398 · 1 Session</div>
-          </div>
-        </article>
-
-        <article class="service-card">
-          <div class="service-carousel" data-carousel>
-            <img class="active" src="https://images.squarespace-cdn.com/content/v1/5d5f2058a79cbf000111652a/1586842536251-IY8XEBZ4JINBCSKZKAHT/FaceMassage.jpg" alt="Facial relaxation treatment">
-            <img src="https://i.pinimg.com/1200x/84/cd/b7/84cdb7509c5bacdc80bdf1336985d900.jpg" alt="Natural facial care">
-            <img src="https://i.pinimg.com/1200x/df/fe/bd/dffebdc4792665f4680cdfb0480fd95c.jpg" alt="Relaxing face massage">
-            <img src="https://i.pinimg.com/736x/a7/5e/f0/a75ef039455f894cd59d004e84b09e5a.jpg" alt="Facial spa treatment">
-          </div>
-
-          <div class="service-content">
-            <h3>Signature Package</h3>
-            <div class="meta">3 treatment sessions + 1 complimentary session</div>
-            <p>
-              A focused natural face lifting package designed for guests who want a refreshed,
-              relaxed, and youthful-looking glow through a series of facial relaxation sessions.
-            </p>
-            <div class="price">$1,000 · Total: 4 Sessions</div>
-          </div>
-        </article>
-
-        <article class="service-card">
-          <div class="service-carousel" data-carousel>
-            <img class="active" src="https://i.pinimg.com/1200x/8b/49/32/8b493298510aa82cd86027f2a702918d.jpg" alt="Premium facial relaxation">
-            <img src="https://i.pinimg.com/736x/d8/90/16/d89016192e58e45db9df89f20f748679.jpg" alt="Facial lifting relaxation">
-            <img src="https://i.pinimg.com/1200x/e2/83/5d/e2835d86533ef7754575fb9e329beb11.jpg" alt="Luxury facial care">
-            <img src="https://i.pinimg.com/736x/d1/cf/e1/d1cfe1823699e9cfa29879493520aae9.jpg" alt="Relaxing face treatment">
-          </div>
-
-          <div class="service-content">
-            <h3>Premium Package</h3>
-            <div class="meta">Package plan · Sessions scheduled by appointment</div>
-            <p>
-              A premium option for guests planning ongoing natural face lifting relaxation care.
-              Ideal for those who want a longer-term self-care plan with added package value.
-            </p>
-            <div class="price">Deposit $5,000 · Get $500 Bonus Credit</div>
-          </div>
-        </article>
-
-        <article class="service-card">
-          <div class="service-carousel" data-carousel>
-            <img class="active" src="https://i.pinimg.com/1200x/df/fe/bd/dffebdc4792665f4680cdfb0480fd95c.jpg" alt="VIP facial relaxation service">
-            <img src="https://images.squarespace-cdn.com/content/v1/5d5f2058a79cbf000111652a/1586842536251-IY8XEBZ4JINBCSKZKAHT/FaceMassage.jpg" alt="Natural face lifting care">
-            <img src="https://i.pinimg.com/1200x/84/cd/b7/84cdb7509c5bacdc80bdf1336985d900.jpg" alt="Relaxing facial spa">
-            <img src="https://i.pinimg.com/1200x/8b/49/32/8b493298510aa82cd86027f2a702918d.jpg" alt="Facial relaxation experience">
-          </div>
-
-          <div class="service-content">
-            <h3>VIP Annual Membership</h3>
-            <div class="meta">Annual membership · Sessions scheduled by appointment</div>
-            <p>
-              A VIP annual option for guests committed to consistent natural face lifting
-              relaxation care throughout the year, with elevated membership benefits.
-            </p>
-            <div class="price">Deposit $10,000 · Get $1,200 Bonus Credit</div>
+            <h3>🎁 VIP AGE-LOCKING PACKAGES</h3>
+            <p>Buy 3 Sessions, Get 1 Complimentary Session — 4 Sessions Total. Non-refundable.</p>
+            <div class="service-menu-item">
+              <h4>Signature Anti-Aging Package</h4>
+              <div class="meta">90 min × 4 &middot; <span class="menu-price">$747</span></div>
+              <p>Total Value $996 · Save $249</p>
+            </div>
+            <div class="service-menu-item">
+              <h4>Luxury Face &amp; Neck Package</h4>
+              <div class="meta">120 min × 4 &middot; <span class="menu-price">$987</span></div>
+              <p>Total Value $1,316 · Save $329</p>
+            </div>
           </div>
         </article>
       </div>
 
-      <div class="reward-box">
-        <h3>Referral Rewards</h3>
+      <div class="reward-box studio-policy">
+        <h3>📋 STUDIO POLICY, PARKING &amp; BOOKING</h3>
+        <p><strong>100% Private Suite:</strong> One client at a time—no waiting, no crowded rooms, no sales pressure.</p>
+        <p><strong>Strictly By Appointment Only:</strong> Please text, call, or email at least 24 hours in advance to reserve your private session (Hours: 11:00 AM – 6:00 PM).</p>
+        <p><strong>24-Hour Cancellation Notice:</strong> Please notify us at least 24 hours ahead if you need to reschedule.</p>
+        <p><strong>Parking Tip:</strong> Our storefront faces South Main Street with no front lot—please drive around to the large, free parking lot located directly behind our building.</p>
         <p>
-          Refer a friend who purchases any package and enjoy 15% off your next treatment package.
-          Packages are non-refundable.
+          <strong>Phone / Text:</strong> <a href="tel:8483887519">848-388-7519</a> |
+          <strong>Email:</strong> <a href="mailto:jhrelaxation@gmail.com">jhrelaxation@gmail.com</a> |
+          <strong>Address:</strong> 9 South Main St, Suite F1, Marlboro, NJ 07746
         </p>
       </div>
     </section>
@@ -1309,8 +1398,7 @@
         <div class="small">Booking</div>
         <h2>Book Your Relaxation &amp; Wellness Visit</h2>
         <p>
-          Explore available appointments and choose a facial relaxation experience that suits you.
-          For details about wellness offerings, please contact our studio directly.
+          All sessions are strictly by appointment only. Please text, call, or email at least 24 hours in advance to reserve your private facial sculpting or whole-body wellness session.
         </p>
       </div>
 
@@ -1318,7 +1406,7 @@
         <div class="booking-info">
           <h3>Book Online or by Phone</h3>
           <p>
-            Use the button below to view real-time availability and reserve your appointment.
+            Use the button below to view availability, or contact our studio to reserve your private session at least 24 hours in advance.
           </p>
 
           <div class="booking-actions">
@@ -1329,7 +1417,7 @@
 
           <p><strong>Phone:</strong> <a href="tel:8483887519">848-388-7519</a></p>
           <p><strong>Email:</strong> <a href="mailto:jhrelaxation@gmail.com">jhrelaxation@gmail.com</a></p>
-          <p><strong>Location:</strong> 9 South Main Street, St F1, Marlboro, NJ 07746</p>
+          <p><strong>Location:</strong> 9 South Main St, Suite F1, Marlboro, NJ 07746</p>
         </div>
       </div>
     </section>
@@ -1383,7 +1471,7 @@
         <div class="faq-item">
           <button class="faq-question" type="button" aria-expanded="false">What is J&amp;H Relaxation &amp; Wellness? <span aria-hidden="true">+</span></button>
           <div class="faq-answer">
-            <p>We are a relaxation and wellness studio in Marlboro, NJ, focused on gentle facial relaxation and self-care. We also feature whole-body wellness information; contact us to ask which experiences are currently available.</p>
+            <p>We are a private, by-appointment-only studio in Marlboro, NJ, offering 100% hands-on facial sculpting and our featured Quan Tong Master Meridian Therapy system. Each session is personalized for one client at a time.</p>
           </div>
         </div>
 
@@ -1404,14 +1492,14 @@
         <div class="faq-item">
           <button class="faq-question" type="button">What is your cancellation policy? <span>+</span></button>
           <div class="faq-answer">
-            <p>Please call 848-388-7519 as soon as possible if you need to change or cancel your appointment.</p>
+            <p>Please notify us at least 24 hours ahead if you need to reschedule. Call or text 848-388-7519, or email jhrelaxation@gmail.com.</p>
           </div>
         </div>
 
         <div class="faq-item">
           <button class="faq-question" type="button">Is there parking available? <span>+</span></button>
           <div class="faq-answer">
-            <p>Please call before your visit for the most current parking guidance near 9 South Main Street, St F1, Marlboro, NJ.</p>
+            <p>Our storefront faces South Main Street with no front parking lot. Please drive around to the large, free parking lot located directly behind our building.</p>
           </div>
         </div>
       </div>
@@ -1439,13 +1527,13 @@
 
           <div class="contact-line">
             <strong>Address</strong>
-            9 South Main Street, St F1<br />
+            9 South Main St, Suite F1<br />
             Marlboro, NJ 07746
           </div>
 
           <div class="contact-line">
             <strong>Hours</strong>
-            11:00AM-6:00PM.
+            11:00 AM - 6:00 PM (By Appointment Only)
           </div>
 
           <div class="contact-line">
@@ -1458,7 +1546,7 @@
           class="map"
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=9%20South%20Main%20Street%20St%20F1%2C%20Marlboro%2C%20NJ%2007746&output=embed">
+          src="https://www.google.com/maps?q=9%20South%20Main%20St%2C%20Suite%20F1%2C%20Marlboro%2C%20NJ%2007746&output=embed">
         </iframe>
       </div>
     </section>
