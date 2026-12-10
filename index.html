@@ -388,10 +388,10 @@
     .feature-poster-carousel {
       position: relative;
       width: 100%;
-      min-height: 640px;
+      aspect-ratio: 1 / 1;
       border-radius: 26px;
       overflow: hidden;
-      background: #ead8ba;
+      background: #f2e3cf;
     }
 
     .feature-poster-carousel img {
@@ -399,7 +399,7 @@
       inset: 0;
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       opacity: 0;
       transform: scale(1.03);
       transition: opacity 1s ease, transform 1.2s ease;
@@ -408,6 +408,15 @@
     .feature-poster-carousel img.active {
       opacity: 1;
       transform: scale(1);
+    }
+
+    .feature-disclaimer {
+      margin-top: 12px;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: var(--brown-soft);
     }
 
     .feature-content {
@@ -910,10 +919,6 @@
       .service-carousel {
         height: 320px;
       }
-
-      .feature-poster-carousel {
-        min-height: 760px;
-      }
     }
 
     @media (max-width: 560px) {
@@ -982,10 +987,6 @@
 
       .feature-icons {
         grid-template-columns: 1fr;
-      }
-
-      .feature-poster-carousel {
-        min-height: 540px;
       }
 
       .review-card {
@@ -1057,8 +1058,64 @@
       margin-top: 10px;
     }
 
+    /* 5-category service menu + per-item booking */
+    .category-tag {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 5px 12px;
+      margin-bottom: 12px;
+      border-radius: 999px;
+      background: rgba(184, 139, 69, 0.14);
+      color: var(--gold);
+      font-family: Arial, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .service-menu-item .item-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .book-link {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #fff;
+      font-family: Arial, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: background 0.25s ease;
+    }
+
+    .book-link:hover,
+    .book-link:focus-visible {
+      background: #9c7336;
+    }
+
+    .service-note {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      font-style: italic;
+    }
+
     @media (min-width: 981px) {
       .wellness-gallery-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        width: calc((100% - 28px) / 2);
+        justify-self: center;
+      }
+
+      .service-card:last-child:nth-child(odd) {
         grid-column: 1 / -1;
         width: calc((100% - 28px) / 2);
         justify-self: center;
@@ -1151,12 +1208,13 @@
       <div class="features-grid">
         <div class="feature-showcase">
           <div class="feature-poster-carousel" data-feature-carousel>
-            <img class="active" src="11.jpg" alt="New Anti-Aging Technology">
-            <img src="22.png" alt="Holistic Face Relaxation">
-            <img src="2.jpg" alt="Holistic Face Relaxation">
-            <img src="3.jpg" alt="Holistic Face Relaxation">
-            <img src="33.jpg" alt="Holistic Face Relaxation">
+            <img class="active" src="https://img.dingliuads.com/file/1796894771246_lQDPKHSWMf1vK2nNA4HNBDiw07xWIsxzGwsK6HriGgjQBA_1080_897.jpg" alt="Before and after example of a holistic face lift massage" width="1080" height="897" decoding="async">
+            <img src="https://img.dingliuads.com/file/1796894778235_lQDPJwn_KnmyimnNBQDNBQCwc951J47t4CEK6HriGgjQAg_1280_1280.jpg" alt="Before and after example of hands-on facial massage" width="1280" height="1280" loading="lazy" decoding="async">
+            <img src="https://img.dingliuads.com/file/1796894779025_lQDPJxYKWlt8amnNBQDNBQCwNgdij1zLJpIK6HriGgjQAA_1280_1280.jpg" alt="Before and after example of hands-on facial massage" width="1280" height="1280" loading="lazy" decoding="async">
+            <img src="https://img.dingliuads.com/file/1796894789214_lQDPJxiG_87UKmnNAanNAamwsx6upgmazRcK6HriGgjQAw_425_425.jpg" alt="Before and after example of a sculptural face lifting technique" width="425" height="425" loading="lazy" decoding="async">
+            <img src="https://img.dingliuads.com/file/1796894793532_lQDPJx-rFWbTymnNA4TNBkCwSLZ2KtULdNYK6HriGyqnAA_1600_900.jpg" alt="Illustrative before and after facial lifting example" width="1600" height="900" loading="lazy" decoding="async">
           </div>
+          <p class="feature-disclaimer">Illustrative before &amp; after examples of hands-on facial massage techniques. Not J&amp;H clients. Individual results vary.</p>
         </div>
 
         <div class="feature-content">
@@ -1224,24 +1282,17 @@
       </div>
 
       <div class="wellness-gallery-grid">
+        <!-- Kept: last poster with contact info -->
         <div class="wellness-gallery-card">
-          <img src="31.jpg" alt="Whole-body wellness overview">
+          <img src="https://img.dingliuads.com/file/1796629726884_lQDPJwgeCyV6ZanNBLDNA4CwZu4Tg5rEgyQK5V1vUbDiAA_896_1200.jpg" alt="Whole-Body Wellness System six modes, by appointment only, text or call 848-388-7519" width="896" height="1200" loading="lazy" decoding="async">
         </div>
 
         <div class="wellness-gallery-card">
-          <img src="32.jpg" alt="Whole-body wellness system and six modes">
+          <img src="https://img.dingliuads.com/file/1796895226066_lQDPJwo_vYhX5anNBLDNA3-wB37anCMFR_wK5V1vUbDiAQ_895_1200.jpg" alt="Wholebody Wellness Master soothing herbal warmth, 9 South Main Street Marlboro NJ, (848) 388-7519" width="895" height="1200" loading="lazy" decoding="async">
         </div>
 
         <div class="wellness-gallery-card">
-          <img src="https://img.dingliuads.com/file/1796629702031_lQDPJwr1o5yLBCnNBIDNA6Cwxre0v8aRGzcK5VvdJL1lAA_928_1152.jpg" alt="Wholebody Wellness Experience new client trial promotional poster" width="928" height="1152" loading="lazy" decoding="async">
-        </div>
-
-        <div class="wellness-gallery-card">
-          <img src="https://img.dingliuads.com/file/1796629702416_lQDPJw-BysSR96nNBLDNA3-w7XGjFFcaemIK5Vvj2pIRAA_895_1200.jpg" alt="Wholebody Wellness Master soothing herbal warmth and relaxation" width="895" height="1200" loading="lazy" decoding="async">
-        </div>
-
-        <div class="wellness-gallery-card">
-          <img src="https://img.dingliuads.com/file/1796629726884_lQDPJwgeCyV6ZanNBLDNA4CwZu4Tg5rEgyQK5V1vUbDiAA_896_1200.jpg" alt="Whole-Body Wellness System six modes and booking information" width="896" height="1200" loading="lazy" decoding="async">
+          <img src="https://img.dingliuads.com/file/1796895225357_lQDPKIOD5Gmv1anNBIDNA6CwlmPnrYDS214K5V1vUbDiAg_928_1152.jpg" alt="Wholebody Wellness Experience new client trial 45 minutes $99, book by appointment 848-388-7519" width="928" height="1152" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
@@ -1254,12 +1305,46 @@
         <p>Private 1-on-1 Sanctuary &middot; Strictly By Appointment Only</p>
       </div>
 
-      <div class="section-heading">
-        <h3>✨ NEW CLIENT TRIAL SPECIALS (Limited Time)</h3>
-        <p>First-time clients only. Every first visit includes a complimentary skin aging or wellness assessment.</p>
-      </div>
-
       <div class="service-grid">
+        <!-- Category 1 -->
+        <article class="service-card">
+          <div class="service-carousel poster-full" data-carousel>
+            <img class="active" src="https://img.dingliuads.com/file/1796895225357_lQDPKIOD5Gmv1anNBIDNA6CwlmPnrYDS214K5V1vUbDiAg_928_1152.jpg" alt="Wholebody Wellness Experience new client trial poster" loading="lazy" decoding="async">
+            <img src="https://img.dingliuads.com/file/1796894771246_lQDPKHSWMf1vK2nNA4HNBDiw07xWIsxzGwsK6HriGgjQBA_1080_897.jpg" alt="Illustrative before and after facial massage example" loading="lazy" decoding="async">
+          </div>
+
+          <div class="service-content">
+            <span class="category-tag">Category 1</span>
+            <h3>✨ NEW CLIENT SPECIALS</h3>
+            <p>First-time clients only. Every visit includes a complimentary skin aging assessment.</p>
+            <div class="service-menu-item">
+              <div class="item-row">
+                <h4>Natural Face Lifting &amp; Sculpting (New Client Special)</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=764833c0-1ada-4db9-84ee-1549780071ef&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Natural Face Lifting &amp; Sculpting (New Client Special)" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
+              <div class="meta">60 min &middot; <span class="menu-price">$99</span></div>
+              <p>First-time clients only. Reg. $169. Includes a complimentary skin aging assessment. Visible lifting, firmer facial contours, and a radiant glow after just one session.</p>
+            </div>
+            <div class="service-menu-item">
+              <div class="item-row">
+                <h4>Signature Anti-Aging Treatment (New Client Special)</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=19980c52-c517-4b91-987b-3162f0b00aec&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Signature Anti-Aging Treatment (New Client Special)" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
+              <div class="meta">90 min &middot; <span class="menu-price">$198</span></div>
+              <p>First-time clients only. Reg. $249. Includes a complimentary skin aging assessment. Deep age-locking rejuvenation targeting fine lines, elasticity, and facial sculpting.</p>
+            </div>
+            <div class="service-menu-item">
+              <div class="item-row">
+                <h4>Targeted Trigger Point Release (New Client Special)</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=49533003-d227-4953-82ee-d07905c557af&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Targeted Trigger Point Release (New Client Special)" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
+              <div class="meta">45 min &middot; <span class="menu-price">$99</span></div>
+              <p>First-time clients only. Reg. $129. Includes a complimentary wellness assessment. Focused upper-body release to relieve tension and improve circulation.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Category 2 -->
         <article class="service-card">
           <div class="service-carousel" data-carousel>
             <img class="active" src="https://i.pinimg.com/1200x/84/cd/b7/84cdb7509c5bacdc80bdf1336985d900.jpg" alt="Hands-on facial care" loading="lazy" decoding="async">
@@ -1269,91 +1354,129 @@
           </div>
 
           <div class="service-content">
-            <h3>💎 100% HANDS-ON FACIAL REJUVENATION &amp; AGE-LOCKING</h3>
+            <span class="category-tag">Category 2</span>
+            <h3>💎 FACIAL REJUVENATION &amp; AGE-LOCKING</h3>
             <p>Device-Free · Non-Invasive · No Injections · No Botox · No Thread Lifting</p>
             <div class="service-menu-item">
-              <h4>Express Age-Locking Sculpting</h4>
+              <div class="item-row">
+                <h4>Express Age-Locking Sculpting</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=c53accbb-a94c-43ee-b9d9-4aaecc90f91b&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Express Age-Locking Sculpting" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
               <div class="meta">30 min &middot; <span class="menu-price">$89</span></div>
-              <p>Quick manual lifting, de-puffing, and instant radiance boost—ideal for a midday refresh.</p>
+              <p>Quick lifting, de-puffing, and instant radiance boost.</p>
             </div>
             <div class="service-menu-item">
-              <h4>Natural Face Lifting &amp; Sculpting</h4>
+              <div class="item-row">
+                <h4>Natural Face Lifting &amp; Sculpting</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=9edd1b23-86cf-4ef8-8ce2-ef855d7e89f8&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Natural Face Lifting &amp; Sculpting" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
               <div class="meta">60 min &middot; <span class="menu-price">$169</span></div>
-              <p>Deep fascia and collagen activation to naturally sculpt jawline and lift cheeks.</p>
+              <p>Deep collagen activation and contour sculpting for jawline and cheeks.</p>
             </div>
             <div class="service-menu-item">
-              <h4>Signature Anti-Aging Treatment</h4>
+              <div class="item-row">
+                <h4>Signature Anti-Aging Treatment</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=32f1945d-8fa8-4469-ae78-beddc476351a&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Signature Anti-Aging Treatment" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
               <div class="meta">90 min &middot; <span class="menu-price">$249</span></div>
-              <p>Comprehensive hands-on anti-aging care targeting fine lines, firmness, and skin vitality.</p>
+              <p>Comprehensive anti-aging care targeting fine lines, firmness, and skin vitality.</p>
             </div>
             <div class="service-menu-item">
-              <h4>Luxury Face &amp; Neck Rejuvenation</h4>
+              <div class="item-row">
+                <h4>Luxury Face &amp; Neck Rejuvenation</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=bf9f2663-f7d5-44b6-9443-998bb22421ad&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Luxury Face &amp; Neck Rejuvenation" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
               <div class="meta">120 min &middot; <span class="menu-price">$329</span></div>
-              <p>Ultimate dual-zone lifting and deep rejuvenation for both face and neck.</p>
+              <p>Ultimate dual-zone lifting and deep hydration for both face and neck.</p>
             </div>
           </div>
         </article>
 
+        <!-- Category 3 -->
         <article class="service-card">
-          <div class="service-carousel poster-full" data-carousel>
-            <img class="active" src="31.jpg" alt="Whole-body wellness system overview" loading="lazy" decoding="async">
-            <img src="32.jpg" alt="Whole-body wellness system and six modes" loading="lazy" decoding="async">
+          <div class="service-carousel" data-carousel>
+            <img class="active" src="https://images.squarespace-cdn.com/content/v1/5d5f2058a79cbf000111652a/1586842536251-IY8XEBZ4JINBCSKZKAHT/FaceMassage.jpg" alt="Manual facial massage" loading="lazy" decoding="async">
+            <img src="https://i.pinimg.com/1200x/84/cd/b7/84cdb7509c5bacdc80bdf1336985d900.jpg" alt="Hands-on facial care" loading="lazy" decoding="async">
           </div>
 
           <div class="service-content">
-            <h3>⚡ WHOLE-BODY WELLNESS SYSTEM &amp; THERAPEUTIC RECOVERY</h3>
+            <span class="category-tag">Category 3</span>
+            <h3>🌿 SIGNATURE COMBINATION RITUALS</h3>
+            <p>HANDS-ON FACIAL + BODY WELLNESS</p>
+            <div class="service-menu-item">
+              <div class="item-row">
+                <h4>Face &amp; Neck Renewal</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=fb4bcbd4-990c-4826-84c0-0f2eea46b570&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Face &amp; Neck Renewal" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
+              <div class="meta">60 min &middot; <span class="menu-price">$159</span></div>
+              <p>Targeted firming and brightening care for early signs of aging.</p>
+            </div>
+            <div class="service-menu-item">
+              <div class="item-row">
+                <h4>Body &amp; Face Rejuvenation</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=9cf7c38c-51f3-40dd-8e6d-bf1a5785979d&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Body &amp; Face Rejuvenation" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
+              <div class="meta">90 min &middot; <span class="menu-price">$219</span></div>
+              <p>Full-body meridian relaxation paired with facial lifting for an inside-out glow.</p>
+            </div>
+            <div class="service-menu-item">
+              <div class="item-row">
+                <h4>Ultimate Age-Locking Experience</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=2ab26af6-6da4-49d8-9034-e80ca5b758a5&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Ultimate Age-Locking Experience" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
+              <div class="meta">120 min &middot; <span class="menu-price">$279</span></div>
+              <p>Head-to-toe customized wellness and advanced facial age-locking ritual.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Category 4 -->
+        <article class="service-card">
+          <div class="service-carousel poster-full" data-carousel>
+            <img class="active" src="https://img.dingliuads.com/file/1796895226066_lQDPJwo_vYhX5anNBLDNA3-wB37anCMFR_wK5V1vUbDiAQ_895_1200.jpg" alt="Wholebody Wellness Master soothing herbal warmth" loading="lazy" decoding="async">
+            <img src="https://img.dingliuads.com/file/1796629726884_lQDPJwgeCyV6ZanNBLDNA4CwZu4Tg5rEgyQK5V1vUbDiAA_896_1200.jpg" alt="Whole-Body Wellness System six modes" loading="lazy" decoding="async">
+          </div>
+
+          <div class="service-content">
+            <span class="category-tag">Category 4</span>
+            <h3>💆‍♀️ THERAPEUTIC BODY RECOVERY</h3>
             <p>Powered by our advanced Whole-Body Wellness System &amp; targeted meridian techniques</p>
             <div class="service-menu-item">
-              <h4>Neck &amp; Shoulder Tension Relief</h4>
+              <div class="item-row">
+                <h4>Neck &amp; Shoulder Tension Relief</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=7cd35bc0-eac2-4b34-a64f-7bba7504aef5&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Neck &amp; Shoulder Tension Relief" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
               <div class="meta">30 min &middot; <span class="menu-price">$75</span></div>
               <p>Focused relief for stiff neck and upper-shoulder tightness.</p>
             </div>
             <div class="service-menu-item">
-              <h4>Warm Tone Wellness &amp; Meridian Therapy</h4>
+              <div class="item-row">
+                <h4>Targeted Trigger Point Release</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=34b7247b-54ac-4e92-988e-f27c7ca025b4&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Targeted Trigger Point Release" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
               <div class="meta">45 min &middot; <span class="menu-price">$129</span></div>
-              <p>Deeply penetrates stubborn knots, relieves pain, and restores healthy energy flow.</p>
+              <p>Focused upper-body release to relieve stubborn knots and improve circulation.</p>
             </div>
             <div class="service-menu-item">
-              <h4>Deep Tissue Therapeutic Care</h4>
+              <div class="item-row">
+                <h4>Deep Tissue Therapeutic Care</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=08f2004d-500a-4bb0-97a3-83e55be4c3be&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Deep Tissue Therapeutic Care" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
               <div class="meta">60 min &middot; <span class="menu-price">$139</span></div>
               <p>Full-back and upper-body deep relaxation to melt away chronic stress.</p>
             </div>
             <div class="service-menu-item">
-              <h4>Full Body Muscle &amp; Energy Recovery</h4>
+              <div class="item-row">
+                <h4>Full Body Muscle Recovery</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=a623e159-dc48-431c-a8ab-e6533c927c50&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Full Body Muscle Recovery" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
               <div class="meta">90 min &middot; <span class="menu-price">$189</span></div>
               <p>Head-to-toe meridian and muscle revitalization for complete body balance.</p>
             </div>
           </div>
         </article>
 
-        <article class="service-card">
-          <div class="service-carousel poster-full" data-carousel>
-            <img class="active" src="https://images.squarespace-cdn.com/content/v1/5d5f2058a79cbf000111652a/1586842536251-IY8XEBZ4JINBCSKZKAHT/FaceMassage.jpg" alt="Manual facial massage" loading="lazy" decoding="async">
-            <img src="https://i.pinimg.com/1200x/84/cd/b7/84cdb7509c5bacdc80bdf1336985d900.jpg" alt="Hands-on facial care" loading="lazy" decoding="async">
-            <img src="31.jpg" alt="Whole-body wellness system overview" loading="lazy" decoding="async">
-          </div>
-
-          <div class="service-content">
-            <h3>🌿 SIGNATURE COMBINATION RITUALS</h3>
-            <p>HANDS-ON FACIAL + BODY WELLNESS</p>
-            <div class="service-menu-item">
-              <h4>Face &amp; Neck Renewal</h4>
-              <div class="meta">60 min &middot; <span class="menu-price">$159</span></div>
-              <p>Targeted firming and brightening care for early signs of aging.</p>
-            </div>
-            <div class="service-menu-item">
-              <h4>Body &amp; Face Rejuvenation</h4>
-              <div class="meta">90 min &middot; <span class="menu-price">$219</span></div>
-              <p>Whole-body meridian relaxation paired with hands-on facial lifting for an inside-out glow.</p>
-            </div>
-            <div class="service-menu-item">
-              <h4>Ultimate Age-Locking Experience</h4>
-              <div class="meta">120 min &middot; <span class="menu-price">$279</span></div>
-              <p>Our signature head-to-toe wellness device therapy combined with advanced facial sculpting.</p>
-            </div>
-          </div>
-        </article>
-
+        <!-- Category 5 -->
         <article class="service-card">
           <div class="service-carousel" data-carousel>
             <img class="active" src="https://i.pinimg.com/1200x/8b/49/32/8b493298510aa82cd86027f2a702918d.jpg" alt="Premium facial relaxation" loading="lazy" decoding="async">
@@ -1363,17 +1486,24 @@
           </div>
 
           <div class="service-content">
+            <span class="category-tag">Category 5</span>
             <h3>🎁 VIP AGE-LOCKING PACKAGES</h3>
             <p>Buy 3 Sessions, Get 1 Complimentary Session — 4 Sessions Total. Non-refundable.</p>
             <div class="service-menu-item">
-              <h4>Signature Anti-Aging Package</h4>
+              <div class="item-row">
+                <h4>Signature Anti-Aging Package (4 Sessions)</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=eae4a566-a7bb-45e4-b2ab-671aead88d2a&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Signature Anti-Aging Package (4 Sessions)" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
               <div class="meta">90 min × 4 &middot; <span class="menu-price">$747</span></div>
-              <p>Total Value $996 · Save $249</p>
+              <p>Buy 3 Sessions, Get 1 Complimentary Session · Total Value $996 · Save $249. Non-refundable.</p>
             </div>
             <div class="service-menu-item">
-              <h4>Luxury Face &amp; Neck Package</h4>
+              <div class="item-row">
+                <h4>Luxury Face &amp; Neck Package (4 Sessions)</h4>
+                <a class="book-link" href="https://jhrelaxation.setmore.com/book?step=time-slot&amp;products=199dba13-d2b4-4fc1-bcb3-c90cb3bb70e2&amp;type=service&amp;staff=8e1aa527-f48a-4588-b3af-bc4a5b276ac5&amp;staffSelected=true" aria-label="Book Luxury Face &amp; Neck Package (4 Sessions)" target="_blank" rel="noopener noreferrer">Book</a>
+              </div>
               <div class="meta">120 min × 4 &middot; <span class="menu-price">$987</span></div>
-              <p>Total Value $1,316 · Save $329</p>
+              <p>Buy 3 Sessions, Get 1 Complimentary Session · Total Value $1,316 · Save $329. Non-refundable.</p>
             </div>
           </div>
         </article>
